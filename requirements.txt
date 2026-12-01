@@ -1,0 +1,17 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+torch
+torchvision
+lightkurve
+astropy
+astroquery
+requests
+jupyterlab
+ipykernel
+notebook
+tqdm
